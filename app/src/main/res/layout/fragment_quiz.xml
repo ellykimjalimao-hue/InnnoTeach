@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/tv_question" android:textSize="20sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/quiz_text_color"/>
+        <ImageView android:id="@+id/img_question" android:layout_width="match_parent" android:layout_height="220dp"
+            android:contentDescription="TODO"
+            android:scaleType="fitCenter" android:layout_marginTop="16dp"/>
+        <RadioGroup android:id="@+id/rg_options" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_next"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/next_question"
+            android:textColor="#000000"
+            tools:ignore="VisualLintButtonSize" />
+    </LinearLayout>
+</ScrollView>
